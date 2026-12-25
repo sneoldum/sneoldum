@@ -1,0 +1,76 @@
+<svg viewBox="0 0 900 220" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Selahaddin Şamil Neoldum - Frontend Developer">
+  <defs>
+    <pattern id="dot-grid-light" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#e4e4e7" />
+    </pattern>
+    <radialGradient id="glow-indigo-light" cx="82%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#fafafa" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-cyan-light" cx="12%" cy="90%" r="45%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#fafafa" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0891b2" />
+    </linearGradient>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="899" height="219" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Background -->
+    <rect width="900" height="220" fill="#fafafa" />
+    <rect width="900" height="220" fill="url(#dot-grid-light)" opacity="0.9" />
+    <rect width="900" height="220" fill="url(#glow-indigo-light)" />
+    <rect width="900" height="220" fill="url(#glow-cyan-light)" />
+
+    <!-- Left Content -->
+    <!-- Status Pill -->
+    <rect x="44" y="38" width="232" height="26" rx="13" fill="#ffffff" stroke="#e4e4e7" stroke-width="1" />
+    <circle cx="59" cy="51" r="3.5" fill="#16a34a" />
+    <text x="71" y="55" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">FRONTEND DEVELOPER · TURKEY</text>
+
+    <!-- Name -->
+    <text x="44" y="114" fill="#09090b" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8">Selahaddin Şamil Neoldum</text>
+
+    <!-- Subtitle -->
+    <text x="44" y="146" fill="#52525b" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Crafting fast, accessible &amp; visually refined web interfaces.</text>
+
+    <!-- Monospace Stack Line -->
+    <text x="44" y="182" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500">React · Next.js · TypeScript · Tailwind CSS</text>
+
+    <!-- Right Decorative UI Wireframe Card -->
+    <g transform="translate(618, 38)">
+      <!-- Subtle back card -->
+      <rect x="14" y="10" width="224" height="134" rx="12" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1" />
+      <!-- Main preview card -->
+      <rect x="0" y="0" width="224" height="134" rx="12" fill="#ffffff" stroke="#e4e4e7" stroke-width="1" />
+      <!-- Window chrome -->
+      <circle cx="16" cy="16" r="3" fill="#d4d4d8" />
+      <circle cx="28" cy="16" r="3" fill="#d4d4d8" />
+      <circle cx="40" cy="16" r="3" fill="#d4d4d8" />
+      <rect x="166" y="11" width="42" height="10" rx="5" fill="#f4f4f5" />
+      <line x1="0" y1="30" x2="224" y2="30" stroke="#e4e4e7" stroke-width="1" />
+
+      <!-- Wireframe layout blocks -->
+      <rect x="16" y="44" width="64" height="44" rx="6" fill="#eef2ff" />
+      <rect x="16" y="44" width="64" height="44" rx="6" fill="url(#accent-bar-light)" opacity="0.14" />
+      <text x="48" y="71" text-anchor="middle" fill="#4f46e5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">&lt;/&gt;</text>
+
+      <rect x="92" y="46" width="84" height="8" rx="4" fill="#18181b" opacity="0.85" />
+      <rect x="92" y="61" width="114" height="6" rx="3" fill="#a1a1aa" />
+      <rect x="92" y="73" width="92" height="6" rx="3" fill="#d4d4d8" />
+
+      <!-- Bottom pill / button bar -->
+      <rect x="16" y="102" width="126" height="16" rx="5" fill="#fafafa" stroke="#e4e4e7" stroke-width="1" />
+      <rect x="24" y="107.5" width="58" height="5" rx="2.5" fill="#d4d4d8" />
+      <rect x="150" y="102" width="58" height="16" rx="5" fill="url(#accent-bar-light)" opacity="0.92" />
+    </g>
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="0.5" y="0.5" width="899" height="219" rx="16" fill="none" stroke="#e4e4e7" stroke-width="1" />
+</svg>

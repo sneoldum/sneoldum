@@ -1,40 +1,77 @@
- <h3 align="center">A passionate full stack developer from Turkey</h3>
-
 <div align="center">
-  <img src="https://profile-counter.glitch.me/sneoldum/count.svg?"  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Selahaddin Şamil Neoldum — Frontend Developer" src="./assets/header-dark.svg" width="100%" />
+  </picture>
 </div>
 
-- 👨‍💻 All of my projects are available at [sneoldum.github.io](https://sneoldum.github.io)
+<br />
 
-- 💬 Ask me about **.NET, HTML**
+<div align="center">
+  <a href="https://sneoldum.github.io" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-18181b?style=for-the-badge&logo=vercel&logoColor=fafafa" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/selahaddin-samil-neoldum" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=linkedin&logoColor=fafafa" alt="LinkedIn" />
+  </a>
+  <a href="mailto:neoldums@gmail.com">
+    <img src="https://img.shields.io/badge/Email-18181b?style=for-the-badge&logo=gmail&logoColor=fafafa" alt="Email" />
+  </a>
+  <a href="https://www.buymeacoffee.com/neoldums" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-18181b?style=for-the-badge&logo=buymeacoffee&logoColor=fafafa" alt="Buy Me a Coffee" />
+  </a>
+</div>
 
-- 📫 How to reach me **neoldums@gmail.com**
+<br />
 
-- 📄 Know about my experiences [https://sneoldum.github.io/about.html](https://sneoldum.github.io/about.html)
+### About
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/selahaddin-samil-neoldum" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="selahaddin-samil-neoldum" height="30" width="40" /></a>
+I'm a frontend developer focused on building modern, responsive, and animation-rich web experiences with **React**, **Next.js**, **TypeScript**, and **Tailwind CSS**. I care deeply about UI craft, motion design, and clean component architecture — backed by full-stack roots in **.NET** and relational/NoSQL databases.
+
+More about my experience and projects at **[sneoldum.github.io](https://sneoldum.github.io/about.html)**.
+
+---
+
+### Tech Stack
+
+**Frontend & UI**
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,css,html,figma&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,css,html,figma&theme=light" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,css,html,figma&theme=dark" alt="Frontend and UI technologies" />
+  </picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
- <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> 
-<a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-<a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> 
-<a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> 
+<sub>Framer Motion · shadcn/ui · Responsive Design · Accessibility</sub>
+
+**Backend & Data** *(also familiar with)*
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,mongodb&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,dotnet,mongodb&theme=light" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,mongodb&theme=dark" alt="Backend and data technologies" />
+  </picture>
 </p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/neoldums"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="neoldums" /></a></p><br><br>
-<div >
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sneoldum&show_icons=true&locale=en&layout=compact" alt="sneoldum" /></p>
+<sub>SQL Server</sub>
 
-<p style ="display: block">&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sneoldum&show_icons=true&cache_seconds=1800&locale=en" alt="sneoldum" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sneoldum&" alt="sneoldum" /></p>
-    
+### GitHub Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sneoldum&show_icons=true&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa&icon_color=818cf8&cache_seconds=1800" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sneoldum&show_icons=true&hide_border=true&bg_color=00000000&title_color=09090b&text_color=52525b&icon_color=4f46e5&cache_seconds=1800" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=sneoldum&show_icons=true&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa&icon_color=818cf8&cache_seconds=1800" alt="sneoldum GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=sneoldum&layout=compact&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=sneoldum&layout=compact&hide_border=true&bg_color=00000000&title_color=09090b&text_color=52525b" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=sneoldum&layout=compact&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa" alt="sneoldum top languages" />
+  </picture>
 </div>

@@ -38,40 +38,23 @@ More about my experience and projects at **[samil.dpdns.org](https://samil.dpdns
 **Frontend & UI**
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,css,html,figma&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,css,html,figma&theme=light" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,css,html,figma&theme=dark" alt="Frontend and UI technologies" />
-  </picture>
+  <img src="https://img.shields.io/badge/React-18181b?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-18181b?style=for-the-badge&logo=nextdotjs&logoColor=ffffff" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-18181b?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-18181b?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-18181b?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-18181b?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-18181b?style=for-the-badge&logo=css&logoColor=663399" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Framer_Motion-18181b?style=for-the-badge&logo=framer&logoColor=0055FF" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-18181b?style=for-the-badge&logo=shadcnui&logoColor=ffffff" alt="shadcn/ui" />
+  <img src="https://img.shields.io/badge/Figma-18181b?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
 </p>
-
-<sub>Framer Motion · shadcn/ui · Responsive Design · Accessibility</sub>
 
 **Backend & Data** *(also familiar with)*
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,mongodb&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,dotnet,mongodb&theme=light" />
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,mongodb&theme=dark" alt="Backend and data technologies" />
-  </picture>
+  <img src="https://img.shields.io/badge/C%23-18181b?style=for-the-badge&logo=sharp&logoColor=512BD4" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-18181b?style=for-the-badge&logo=dotnet&logoColor=512BD4" alt=".NET" />
+  <img src="https://img.shields.io/badge/MongoDB-18181b?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/SQL_Server-18181b?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927" alt="SQL Server" />
 </p>
-
-<sub>SQL Server</sub>
-
----
-
-### GitHub Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sneoldum&show_icons=true&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa&icon_color=818cf8&cache_seconds=1800" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sneoldum&show_icons=true&hide_border=true&bg_color=00000000&title_color=09090b&text_color=52525b&icon_color=4f46e5&cache_seconds=1800" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=sneoldum&show_icons=true&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa&icon_color=818cf8&cache_seconds=1800" alt="sneoldum GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=sneoldum&layout=compact&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=sneoldum&layout=compact&hide_border=true&bg_color=00000000&title_color=09090b&text_color=52525b" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=sneoldum&layout=compact&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa" alt="sneoldum top languages" />
-  </picture>
-</div>

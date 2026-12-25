@@ -9,7 +9,7 @@
 <br />
 
 <div align="center">
-  <a href="https://sneoldum.github.io" target="_blank" rel="noreferrer">
+  <a href="https://samil.dpdns.org" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-18181b?style=for-the-badge&logo=vercel&logoColor=fafafa" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/selahaddin-samil-neoldum" target="_blank" rel="noreferrer">
@@ -29,7 +29,7 @@
 
 I'm a frontend developer focused on building modern, responsive, and animation-rich web experiences with **React**, **Next.js**, **TypeScript**, and **Tailwind CSS**. I care deeply about UI craft, motion design, and clean component architecture — backed by full-stack roots in **.NET** and relational/NoSQL databases.
 
-More about my experience and projects at **[sneoldum.github.io](https://sneoldum.github.io/about.html)**.
+More about my experience and projects at **[samil.dpdns.org](https://samil.dpdns.org)**.
 
 ---
 
